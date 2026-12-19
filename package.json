@@ -1,0 +1,12 @@
+{
+  "name": "lab17-serialization",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "protobufjs": "^7.4.0",
+    "xml-js": "^1.6.11"
+  }
+}
